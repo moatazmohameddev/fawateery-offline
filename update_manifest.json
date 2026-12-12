@@ -4,7 +4,7 @@
   "latestBuild": 11,
   "minimumSupportedVersion": "1.0.0",
   "minimumSupportedBuild": 1,
-  "forceUpdate": false,
+  "forceUpdate": true,
   "androidUrl": "https://play.google.com/store/apps/details?id=com.fawateery.offline",
   "windowsUrl": "https://github.com/moatazmohameddev/fawateery-offline/releases/latest/download/fawateery_offline.exe",
   "title": "يتوفر تحديث جديد",
