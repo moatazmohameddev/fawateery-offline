@@ -1,0 +1,12 @@
+{
+  "enabled": true,
+  "latestVersion": "1.0.0",
+  "latestBuild": 9,
+  "minimumSupportedVersion": "1.0.0",
+  "minimumSupportedBuild": 1,
+  "forceUpdate": false,
+  "androidUrl": "https://play.google.com/store/apps/details?id=com.fawateery.offline",
+  "windowsUrl": "https://github.com/moatazmohameddev/fawateery-offline/releases/latest/download/fawateery_offline.exe",
+  "title": "يتوفر تحديث جديد",
+  "message": "يرجى تحديث فواتيري أوفلاين للاستمرار في الاستخدام."
+}
