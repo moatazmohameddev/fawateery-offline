@@ -1,7 +1,7 @@
 {
   "enabled": true,
-  "latestVersion": "1.0.0",
-  "latestBuild": 9,
+  "latestVersion": "1.0.1",
+  "latestBuild": 10,
   "minimumSupportedVersion": "1.0.0",
   "minimumSupportedBuild": 1,
   "forceUpdate": false,
